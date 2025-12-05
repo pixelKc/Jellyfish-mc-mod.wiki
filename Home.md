@@ -1,3 +1,3 @@
 # Jellyfish Mod Wiki
 
-[Jellyfish (mob)](JellyfishMob)
+[Jellyfish (mob)](Jellyfish (Mob))
